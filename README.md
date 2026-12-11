@@ -1,5 +1,11 @@
 # Detroit RDoc Tool
 
+## Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under [`plugins/detroit-rdoc`](https://github.com/detroit/detroit/tree/master/plugins/detroit-rdoc). Its release tags there are named `detroit-rdoc-VERSION`.
+This repository is archived.
+
 [Website](http://rubyworks.github.com/detroit-rdoc) /
 [Report Issue](http://github.com/rubyworks/detroit-rdoc/issues) /
 [Development](http://github.com/rubyworks/detroit-rdoc)
